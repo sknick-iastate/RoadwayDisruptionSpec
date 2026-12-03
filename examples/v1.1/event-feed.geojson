@@ -1,0 +1,214 @@
+{
+  "type": "FeatureCollection",
+  "feedInfo": {
+    "id": "5bc62e48-12c5-404b-b8ee-015d862d1cdf",
+    "publisher": "Example State Department of Transportation",
+    "contact_name": "Traffic Management Center",
+    "contact_email": "tmc@example.gov",
+    "published_frequency": 60,
+    "published_date_time": "2026-12-03T15:05:00Z",
+    "version": "1.1",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "data_sources": [
+      {
+        "data_source_id": "8db2e672-7fc4-473d-9e00-7889b6e446b3",
+        "organization_name": "Example State Department of Transportation",
+        "contact_name": "Traffic Management Center",
+        "contact_email": "tmc@example.gov",
+        "collection_frequency": 60,
+        "collection_date_time": "2026-12-03T15:04:30Z"
+      }
+    ]
+  },
+  "features": [
+    {
+      "id": "89859745-831c-4b54-9c86-6824c5c4d2dd",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "8db2e672-7fc4-473d-9e00-7889b6e446b3",
+          "event_type": "Incident",
+          "road_names": ["I-80"],
+          "direction": "eastbound",
+          "name": "Crash on I-80 EB near Exit 125",
+          "description": "Two-vehicle crash blocking the right lane. Emergency responders on scene.",
+          "creation_date": "2026-12-03T14:42:00Z",
+          "update_date": "2026-12-03T15:01:00Z",
+          "related_events": [
+            { "type": "road_weather", "related_event_id": "a85445a2-5dd0-473c-b7c7-e550a89f4892" },
+            { "type": "detour", "related_event_id": "28772ecc-c381-4804-a817-ffca5a8f042d" }
+          ]
+        },
+        "incident_type": "crash",
+        "event_status": "confirmed",
+        "emergency_response_on_scene": "yes",
+        "detour_active": "yes",
+        "lanes_affected_amount": "2",
+        "lanes_affected_numbered": "2,3",
+        "lanes_affected_text": "Right lane and right shoulder closed",
+        "lanes_affected_status": "closed",
+        "lanes_affected_type": "general",
+        "traveler_impact": "Slow moving traffic; expect delays of 20 minutes",
+        "traveler_advisory": "Use the posted detour or delay your trip",
+        "mobile_work_zone_present": "no",
+        "associated_id": "a85445a2-5dd0-473c-b7c7-e550a89f4892",
+        "beginning_cross_street": "Exit 125",
+        "beginning_reference_post": 125.4,
+        "reference_post_unit": "miles",
+        "is_start_position_verified": true,
+        "is_end_position_verified": false,
+        "start_date": "2026-12-03T14:40:00Z",
+        "end_date": "2026-12-03T16:30:00Z",
+        "is_start_date_verified": true,
+        "is_end_date_verified": false,
+        "location_method": "Point",
+        "vehicle_lane_impact": "some-lanes-closed-merge-left",
+        "lanes": [
+          { "order": 1, "status": "open", "type": "general" },
+          { "order": 2, "status": "closed", "type": "general" },
+          { "order": 3, "status": "closed", "type": "shoulder" }
+        ],
+        "cameraLinks": [
+          {
+            "image_url": "https://example.gov/cameras/i80-125/latest.jpg",
+            "image_timestamp": "2026-12-03T15:00:00Z",
+            "is_image_url_public": true,
+            "image_update_frequency": 60,
+            "geometry": { "type": "Point", "coordinates": [-93.7020, 41.5999] }
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-93.7012, 41.5998]
+      }
+    },
+    {
+      "id": "a85445a2-5dd0-473c-b7c7-e550a89f4892",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "8db2e672-7fc4-473d-9e00-7889b6e446b3",
+          "event_type": "Road Weather",
+          "road_names": ["I-80", "I-35"],
+          "direction": "eastbound",
+          "name": "Icy conditions on I-80 EB",
+          "description": "Freezing rain. Bridges and overpasses are icy.",
+          "creation_date": "2026-12-03T12:15:00Z",
+          "update_date": "2026-12-03T15:00:00Z"
+        },
+        "road_weather_type": "freezing rain",
+        "road_weather_impact": "Icy bridges and overpasses",
+        "road_weather_restrictions": "Reduce speed; no passing",
+        "road_weather_advisory": "Rain changing to freezing rain after 18:00; refreeze overnight",
+        "national_weather_service_warning": "Ice Storm Warning https://alerts.weather.gov/",
+        "detour_active": "no",
+        "mobile_work_zone_present": "yes",
+        "event_status": "updated",
+        "reference_post_unit": "miles",
+        "beginning_reference_post": 120.0,
+        "ending_reference_post": 132.0,
+        "is_start_position_verified": false,
+        "is_end_position_verified": false,
+        "start_date": "2026-12-03T12:00:00Z",
+        "end_date": "2026-12-03T20:00:00Z",
+        "location_method": "LineString",
+        "vehicle_lane_impact": "all-lanes-open"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-93.8120, 41.6005],
+          [-93.7500, 41.6001],
+          [-93.7012, 41.5998],
+          [-93.6400, 41.6010]
+        ]
+      }
+    },
+    {
+      "id": "95c4c3f6-76d3-4cb8-85a1-356cdc2f7bd0",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "8db2e672-7fc4-473d-9e00-7889b6e446b3",
+          "event_type": "Planned Special Event",
+          "road_names": ["University Avenue"],
+          "direction": "undefined",
+          "name": "Stadium event traffic",
+          "description": "Heavy traffic and local access only around the stadium before and after the game.",
+          "creation_date": "2026-11-20T18:00:00Z",
+          "update_date": "2026-12-01T09:00:00Z"
+        },
+        "planned_special_event_type": "sporting event",
+        "planned_special_event_name": "Example University Football",
+        "traveler_impact": "Heavy traffic two hours before and after the game",
+        "traveler_restrictions": "Local access only on University Avenue; no parking",
+        "traveler_advisory": "Use park-and-ride lots or delay your trip",
+        "reference_post_unit": "miles",
+        "start_date": "2026-12-05T16:00:00Z",
+        "end_date": "2026-12-05T23:30:00Z",
+        "location_method": "Polygon"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-93.6400, 42.0130],
+            [-93.6300, 42.0130],
+            [-93.6300, 42.0050],
+            [-93.6400, 42.0050],
+            [-93.6400, 42.0130]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "28772ecc-c381-4804-a817-ffca5a8f042d",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "8db2e672-7fc4-473d-9e00-7889b6e446b3",
+          "event_type": "Detour",
+          "road_names": ["US 6", "IA 28"],
+          "direction": "eastbound",
+          "name": "Detour around I-80 EB crash",
+          "description": "Exit at 125, follow US 6 east and IA 28 north back to I-80.",
+          "creation_date": "2026-12-03T14:55:00Z",
+          "update_date": "2026-12-03T15:01:00Z",
+          "related_events": [
+            { "type": "incident", "related_event_id": "89859745-831c-4b54-9c86-6824c5c4d2dd" }
+          ]
+        },
+        "incident_type": "crash",
+        "emergency_response_on_scene": "yes",
+        "presence_of_detour_signs": "yes",
+        "traveler_restrictions": "40-ton gross weight limit on the US 6 bridge",
+        "traveler_information": "Fuel and rest area at US 6 and IA 28",
+        "associated_id": "89859745-831c-4b54-9c86-6824c5c4d2dd",
+        "reference_post_unit": "miles",
+        "start_date": "2026-12-03T14:55:00Z",
+        "end_date": "2026-12-03T16:30:00Z",
+        "is_start_date_verified": true,
+        "is_end_date_verified": false,
+        "location_method": "MultiLineString",
+        "restrictions": [
+          { "type": "gross-weight-limit", "value": 40, "unit": "tons" }
+        ]
+      },
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [-93.7100, 41.5990],
+            [-93.7100, 41.5900],
+            [-93.6900, 41.5900]
+          ],
+          [
+            [-93.6900, 41.5900],
+            [-93.6900, 41.6000]
+          ]
+        ]
+      }
+    }
+  ]
+}
