@@ -57,6 +57,10 @@ Events and observations work together. For example, road weather observations ca
 - **Coordinate order** is longitude, then latitude: `[-93.70, 41.60]`. Reversing them is a common error.
 - **The schema is the authority.** If the User Guide and the schema disagree, the schema wins for implementation and validation. Known differences are listed in [Schema and User Guide differences](notes/schema-vs-user-guide.md).
 
+## Related standards
+
+For how these specs relate to SAE J2945/3 (road weather), SAE J2945/4 (Road Safety Message), SAE J2735, NTCIP 1204 and ITIS, see [SAE V2X alignment](notes/sae-v2x-alignment.md).
+
 ## Validate your own feed
 
 ```sh

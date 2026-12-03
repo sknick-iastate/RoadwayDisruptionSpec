@@ -17,6 +17,7 @@ The specifications themselves are published by USDOT ITS JPO at [usdot-jpo-ode/r
 | Find every road weather `observationType` and its value type | [RoadWeatherObservation › Observation types](spec-content/observations/objects/RoadWeatherObservation.md#observation-types) |
 | Copy a working example | [examples/event-feed.geojson](examples/event-feed.geojson) · [examples/observation-feed.geojson](examples/observation-feed.geojson) |
 | Know where the User Guide and the schema disagree | [Schema and User Guide differences](spec-content/notes/schema-vs-user-guide.md) |
+| See how this relates to SAE J2945/3, J2945/4 and J2735 | [SAE V2X alignment](spec-content/notes/sae-v2x-alignment.md) |
 
 Each reference page has a properties table (name, type, description, required or optional), links to the type of every field, a **Used by** list that links back to the parents, a link to the exact line in the schema, and an example where one exists.
 
@@ -38,6 +39,7 @@ spec-content/
     enumerated-types/        ObservationSource, StationType, AVLObservationType, road weather value lists, ...
   notes/
     schema-vs-user-guide.md  Where the User Guide and the schemas differ
+    sae-v2x-alignment.md     How the specs relate to SAE J2945/3, J2945/4, J2735
 tools/
   generate-docs.js           Builds spec-content/events and spec-content/observations from the schemas
   supplemental.json          Plain-language descriptions the schemas lack (shown with † in the docs)
