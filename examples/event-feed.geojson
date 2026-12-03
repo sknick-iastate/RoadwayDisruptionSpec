@@ -1,0 +1,175 @@
+{
+  "feed_info": {
+    "publisher": "Example State Department of Transportation",
+    "contact_name": "Traffic Management Center",
+    "contact_email": "tmc@example.gov",
+    "update_frequency": 60,
+    "update_date-time": "2026-12-03T15:05:00Z",
+    "version": "1.0",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "data_sources": [
+      {
+        "data_source_id": "8db2e672-7fc4-473d-9e00-7889b6e446b3",
+        "organization_name": "Example State Department of Transportation",
+        "contact_name": "Traffic Management Center",
+        "contact_email": "tmc@example.gov",
+        "update_frequency": 60,
+        "update_date-time": "2026-12-03T15:04:30Z"
+      }
+    ]
+  },
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "id": "89859745-831c-4b54-9c86-6824c5c4d2dd",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "8db2e672-7fc4-473d-9e00-7889b6e446b3",
+          "event_type": "Incident",
+          "road_names": ["I-80"],
+          "direction": "eastbound",
+          "name": "Crash on I-80 EB near Exit 125",
+          "description": "Two-vehicle crash blocking the right lane. Emergency responders on scene.",
+          "creation_date": "2026-12-03T14:42:00Z",
+          "update_date": "2026-12-03T15:01:00Z",
+          "related_events": [
+            { "type": "road_weather", "related_event_id": "a85445a2-5dd0-473c-b7c7-e550a89f4892" },
+            { "type": "detour", "related_event_id": "28772ecc-c381-4804-a817-ffca5a8f042d" }
+          ]
+        },
+        "beginning_cross_street": "Exit 125",
+        "beginning_reference_post": 125.4,
+        "reference_post_unit": "miles",
+        "is_start_position_verified": true,
+        "is_end_position_verified": false,
+        "start_date": "2026-12-03T14:40:00Z",
+        "end_date": "2026-12-03T16:30:00Z",
+        "is_start_date_verified": true,
+        "is_end_date_verified": false,
+        "location_method": "Point",
+        "vehicle_lane_impact": "some-lanes-closed-merge-left",
+        "lanes": [
+          { "order": 1, "status": "open", "type": "general" },
+          { "order": 2, "status": "closed", "type": "general" },
+          { "order": 3, "status": "closed", "type": "shoulder" }
+        ],
+        "restrictions": [
+          { "type": "reduced-width", "value": 11, "unit": "feet" },
+          { "type": "reduced-speed" }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-93.7012, 41.5998]
+      }
+    },
+    {
+      "id": "a85445a2-5dd0-473c-b7c7-e550a89f4892",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "8db2e672-7fc4-473d-9e00-7889b6e446b3",
+          "event_type": "Road Weather",
+          "road_names": ["I-80", "I-35"],
+          "direction": "eastbound",
+          "name": "Icy conditions on I-80 EB",
+          "description": "Freezing rain. Bridges and overpasses are icy.",
+          "creation_date": "2026-12-03T12:15:00Z",
+          "update_date": "2026-12-03T15:00:00Z"
+        },
+        "is_start_position_verified": false,
+        "is_end_position_verified": false,
+        "start_date": "2026-12-03T12:00:00Z",
+        "end_date": "2026-12-03T20:00:00Z",
+        "location_method": "LineString",
+        "vehicle_lane_impact": "all-lanes-open",
+        "restrictions": [
+          { "type": "no-passing" }
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-93.8120, 41.6005],
+          [-93.7500, 41.6001],
+          [-93.7012, 41.5998],
+          [-93.6400, 41.6010]
+        ]
+      }
+    },
+    {
+      "id": "95c4c3f6-76d3-4cb8-85a1-356cdc2f7bd0",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "8db2e672-7fc4-473d-9e00-7889b6e446b3",
+          "event_type": "Planned Special Event",
+          "road_names": ["University Avenue"],
+          "direction": "undefined",
+          "name": "Stadium event traffic",
+          "description": "Expect heavy traffic and local access only around the stadium before and after the game.",
+          "creation_date": "2026-11-20T18:00:00Z",
+          "update_date": "2026-12-01T09:00:00Z"
+        },
+        "start_date": "2026-12-05T16:00:00Z",
+        "end_date": "2026-12-05T23:30:00Z",
+        "location_method": "Polygon",
+        "restrictions": [
+          { "type": "local-access-only" },
+          { "type": "no-parking" }
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-93.6400, 42.0130],
+            [-93.6300, 42.0130],
+            [-93.6300, 42.0050],
+            [-93.6400, 42.0050],
+            [-93.6400, 42.0130]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "28772ecc-c381-4804-a817-ffca5a8f042d",
+      "type": "Feature",
+      "properties": {
+        "core_details": {
+          "data_source_id": "8db2e672-7fc4-473d-9e00-7889b6e446b3",
+          "event_type": "Detour",
+          "road_names": ["US 6", "IA 28"],
+          "direction": "eastbound",
+          "name": "Detour around I-80 EB crash",
+          "description": "Exit at 125, follow US 6 east and IA 28 north back to I-80.",
+          "creation_date": "2026-12-03T14:55:00Z",
+          "update_date": "2026-12-03T15:01:00Z",
+          "related_events": [
+            { "type": "incident", "related_event_id": "89859745-831c-4b54-9c86-6824c5c4d2dd" }
+          ]
+        },
+        "start_date": "2026-12-03T14:55:00Z",
+        "end_date": "2026-12-03T16:30:00Z",
+        "is_start_date_verified": true,
+        "is_end_date_verified": false,
+        "location_method": "MultiLineString"
+      },
+      "geometry": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [-93.7100, 41.5990],
+            [-93.7100, 41.5900],
+            [-93.6900, 41.5900]
+          ],
+          [
+            [-93.6900, 41.5900],
+            [-93.6900, 41.6000]
+          ]
+        ]
+      }
+    }
+  ]
+}

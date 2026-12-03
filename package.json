@@ -1,0 +1,14 @@
+{
+  "name": "road-disruptions-data-spec-docs",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Browsable documentation, examples and a validator for the Roadway Disruptions Event and Observation data specifications v1.0",
+  "scripts": {
+    "docs": "node tools/generate-docs.js",
+    "validate": "node tools/validate.js"
+  },
+  "devDependencies": {
+    "ajv": "^8.20.0",
+    "ajv-formats": "^3.0.1"
+  }
+}

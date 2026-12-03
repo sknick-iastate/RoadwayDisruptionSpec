@@ -1,0 +1,136 @@
+{
+  "type": "FeatureCollection",
+  "feedInfo": {
+    "publisher": "Example State Department of Transportation",
+    "contactName": "Road Weather Program",
+    "contactEmail": "roadweather@example.gov",
+    "timestamp": "2026-12-03T15:05:00Z",
+    "frequency": 300
+  },
+  "dataSources": [
+    {
+      "dataSourceId": "19cde03b-ac89-4f98-8904-9b7fae111ec5",
+      "organizationName": "Example State Department of Transportation",
+      "contactName": "Road Weather Program",
+      "contactEmail": "roadweather@example.gov",
+      "timestamp": "2026-12-03T15:04:00Z",
+      "frequency": 300
+    }
+  ],
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-93.7012, 41.5998, 960]
+      },
+      "properties": {
+        "id": "74499afe-7ea9-4705-940b-2279ee2605ce",
+        "observationSource": "Road Weather",
+        "timestamp": "2026-12-03T15:00:00Z",
+        "roadWeatherStation": {
+          "stationId": "RWIS-080-125",
+          "stationType": "permanent",
+          "observations": [
+            {
+              "timestamp": "2026-12-03T14:55:00Z",
+              "observationType": "AirTemperature",
+              "observationValue": 29.5,
+              "observationUnit": "degF",
+              "observationIndex": 0,
+              "sensorType": "Example Sensor Model A"
+            },
+            {
+              "timestamp": "2026-12-03T14:55:00Z",
+              "observationType": "PavementTemperature",
+              "observationValue": 31.2,
+              "observationUnit": "degF",
+              "observationIndex": 0
+            },
+            {
+              "timestamp": "2026-12-03T14:55:00Z",
+              "observationType": "pavementSensorSurfaceCondition",
+              "observationValue": "ice",
+              "observationIndex": 0
+            },
+            {
+              "timestamp": "2026-12-03T14:55:00Z",
+              "observationType": "PrecipSituation",
+              "observationValue": "frozenPrecipitationModerate",
+              "observationIndex": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-93.6815, 41.6003]
+      },
+      "properties": {
+        "id": "a44fbd29-d48c-4222-8e8f-1ee7e8dba774",
+        "observationSource": "AVL",
+        "timestamp": "2026-12-03T15:02:10Z",
+        "avlVehicle": {
+          "vehicleId": "PLOW-2231",
+          "vehicleType": "Heavy Duty",
+          "vehicleDirection": 90,
+          "vehicleSpeed": 28,
+          "laneOfTravel": "2",
+          "cameraLinks": ["https://example.gov/cameras/plow-2231/latest.jpg"],
+          "observations": [
+            {
+              "timestamp": "2026-12-03T15:02:10Z",
+              "observationType": "Plow Status",
+              "observationValue": "down"
+            },
+            {
+              "timestamp": "2026-12-03T15:02:10Z",
+              "observationType": "Spreader Status",
+              "observationValue": 250,
+              "observationUnit": "lb/lane-mile"
+            },
+            {
+              "timestamp": "2026-12-03T15:01:00Z",
+              "observationType": "Driver observation",
+              "observationValue": "Black ice on bridge deck",
+              "observationValueManual": "Black ice on bridge deck at MM 126"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-93.6550, 41.6008]
+      },
+      "properties": {
+        "id": "abf3c284-aaa7-4bff-8331-27611912c463",
+        "observationSource": "Vehicle CAN bus",
+        "timestamp": "2026-12-03T15:03:00Z",
+        "CANbusVehicle": {
+          "vehicleId": "FLEET-0417",
+          "vehicleType": "Light Duty",
+          "vehicleDirection": 88.5,
+          "vehicleSpeed": 41,
+          "observations": [
+            {
+              "timestamp": "2026-12-03T15:02:58Z",
+              "observationType": "Traction Control Status",
+              "observationValue": "on"
+            },
+            {
+              "timestamp": "2026-12-03T15:02:58Z",
+              "observationType": "Antilock Braking System (ABS) Status",
+              "observationValue": "on"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
